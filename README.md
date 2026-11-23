@@ -72,7 +72,7 @@ py-file-organizer/
 ├── tests/
 │   └── test_smoke.py       # Tests de humo
 ├── pyproject.toml          # Configuración del proyecto
-├── requirements.txt        # Dependencias
+├── requirements.txt        # Sin dependencias de runtime (placeholder)
 ├── .env.example            # Variables de entorno placeholder
 ├── .github/workflows/ci.yml  # CI: Ruff + pytest
 ├── LICENSE
